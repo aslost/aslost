@@ -6,7 +6,6 @@
 
 - 🍚 Usually eating Longjiang Braised Pork Trotter Rice
 - 🥤 Love drinking Mixue Ice Cream & Tea
-- 🛠️ Building and maintaining [cloud-mail](https://github.com/maillab/cloud-mail)
 - ...
 
 ### 🍉Tools and Languages:
