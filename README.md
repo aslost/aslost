@@ -9,4 +9,4 @@
 - ...
 
 ### 🍉Tools and Languages:
-[![My Skills](https://skillicons.dev/icons?i=go,js,java,spring,vue,react,nextjs,ai)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=go,java,js,spring,vue,react,nextjs,ai)](https://skillicons.dev)
